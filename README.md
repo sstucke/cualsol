@@ -31,3 +31,9 @@ En Windows, desde la carpeta del proyecto:
 ```
 iniciar_windows.cmd
 ```
+
+En Linux, para crear el acceso directo en el escritorio y registrar el ícono en el menú/barra de tareas (compila automáticamente si hay cambios):
+
+```
+./instalar_linux.sh
+```
